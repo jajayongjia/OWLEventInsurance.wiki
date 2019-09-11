@@ -8,4 +8,4 @@ Meeting on Sept11:
 6. TeamWork+Client           -- **ZuoFu,Yongjia**
 7. Project Setup             -- **Yongjia**
 
-Current status: Scheduling a meeting with our clients.
+Current status: Scheduling a meeting with our clients. Please prepare some questions before the meeting.
