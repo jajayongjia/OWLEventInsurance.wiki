@@ -1,8 +1,10 @@
 
 
 **Current status:** 
+
 ```
-Scheduling a meeting with our clients. Please prepare some questions before the meeting.
+Scheduling a meeting with our clients.
+Please prepare some questions before the meeting.
 ```
 
 - Sept11
