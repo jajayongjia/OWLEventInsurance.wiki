@@ -8,7 +8,7 @@
 
 - Front Server
 1. will you provide your logo image to us.
-2. what kind of layout you want? Header? Footer? SideBar? Navigation Bar?
+2. what kind of layout do you want? Header? Footer? SideBar? Navigation Bar?
 3. we have some demo UI images, which one do you prefer?
 4. we will first design and develop this website with the mobile size, and later we will expand this website to desktop size.
 5. what kind of color scheme do you prefer?
