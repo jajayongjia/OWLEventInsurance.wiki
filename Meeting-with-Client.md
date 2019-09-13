@@ -25,18 +25,24 @@ options for the event." When can we get this rubric?
 5. There is a part of the requirement that the application will ask the user to type in the info of the insured. Is there a maximum of the number of the insured person(like if there is a group of party holder). Like we can set the maximum (2) or just don't.
 6. Will there be more options in the Insurance Coverage Options step for each of the Liability Criteria.
 7. Should we adjust the original options in the Liability Insurance Coverage Options step after we calibrate insurance plan.
+8. Do you want to set up a regular weekly meeting? When do you think is the best time? And Where? 
 
 
 - Front Server
 1. are we allowed to use the assets from https://owleventcompany.ca/ (relative to 5)
 2. what kind of layout do you want? Header? Footer? SideBar? Navigation Bar?
 3. we have some demo UI images, any comments?
-4. we will first design and develop this website with the mobile size, and later we will expand this website to desktop size.
+4. we will first design and develop this website with the mobile size, and later we
+will expand this website to desktop size.
 5. what kind of color scheme do you prefer? 
 6. do you prefer a social-media authentication? like google and facebook.
 7. are we allowed to add/modify the layout of content
 8. When the user clicked “No，need to change", what page should we redirect? 
 9. Do we need a url that can redirect the user to OWL website? 
+10. 1.	In your Event Insurance App, after the step of “Event Insurance 
+Application Summary & Confirmation”, you only have two options, one is 
+confirmed, the other one is edit until confirmed. What if the user does
+not want to continue? Is there a cancel option?
 
 - Back Server
 1. When can we get the Stripe API and docusign API Intro?
