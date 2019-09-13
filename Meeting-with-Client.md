@@ -9,7 +9,7 @@ Collect User stories :
 2. How many type of users are using this application?
 3. What does the company want from this application? (ex. Client's info, Other event's info)
 4. What can user do in this application? (Public user, Admin user)
-5. If there is a Admin User, what do you want to put on the Admin Page?
+5. If there is a Admin User, what do you want to put on the Admin Page?  (user feedback?)
 6. For the follow-up with client purchase experience part, in what way do we achieve it?  (It could be writing a comment/message, online chatting...)
 
 
