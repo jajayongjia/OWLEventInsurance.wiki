@@ -45,6 +45,7 @@ confirmed, the other one is edit until confirmed. What if the user does
 not want to continue? Is there a cancel option?
 11. Which web browsers should our web application be compatible with?
 12. Is there any font you prefer us to use?
+13. How would you like the call to action component to be designed? Should we reuse the current one on your website?
 
 - Back Server
 1. When can we get the Stripe API and docusign API Intro?
