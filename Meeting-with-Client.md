@@ -21,6 +21,12 @@ Collect User stories :
 3. "will gather basic user information and event-related
 details and using an existing rubric suggests various insurance
 options for the event." When can we get this rubric?
+4. When the user is trying to finish the "Event Insurance Application"(when they are trying to answer the question), will there be several options which the application will provide to the user and let them to select in some specific questions like "Type of Event" and "alcohol inquiries". Or we just let them type in (this may cause some problems)
+5. There is a part of the requirement that the application will ask the user to type in the info of the insured. Is there a maximum of the number of the insured person(like if there is a group of party holder). Like we can set the maximum (2) or just don't.
+6. Can we get the data of all the plans and since we need to calibrate insurance from what the user provides, will the data of the plans be labelled or each plan has the special keys to help us identify which kind of plans we should calibrate based on the informations which the client provided. (this will be harder if there is no options when the user input the data during the "Event Insurance Application")
+7. Will there be more options in the Insurance Coverage Options step for each of the Liability Criteria.
+8. Should we adjust the original options in the Liability Insurance Coverage Options step after we calibrate insurance plan.
+
 
 - Front Server
 1. are we allowed to use the assets from https://owleventcompany.ca/ (relative to 5)
