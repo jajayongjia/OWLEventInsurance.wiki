@@ -39,7 +39,7 @@ will expand this website to desktop size.
 7. are we allowed to add/modify the layout of content
 8. When the user clicked “No，need to change", what page should we redirect? 
 9. Do we need a url that can redirect the user to OWL website? 
-10. 1.	In your Event Insurance App, after the step of “Event Insurance 
+10. In your Event Insurance App, after the step of “Event Insurance 
 Application Summary & Confirmation”, you only have two options, one is 
 confirmed, the other one is edit until confirmed. What if the user does
 not want to continue? Is there a cancel option?
