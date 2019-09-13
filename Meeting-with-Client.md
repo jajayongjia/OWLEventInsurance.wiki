@@ -34,7 +34,7 @@ options for the event." When can we get this rubric?
 3. we have some demo UI images, any comments?
 4. we will first design and develop this website with the mobile size, and later we
 will expand this website to desktop size.
-5. what kind of color scheme do you prefer? 
+5. what kind of color scheme do you prefer? Similar to the logo?
 6. do you prefer a social-media authentication? like google and facebook.
 7. are we allowed to add/modify the layout of content
 8. When the user clicked “No，need to change", what page should we redirect? 
@@ -43,6 +43,8 @@ will expand this website to desktop size.
 Application Summary & Confirmation”, you only have two options, one is 
 confirmed, the other one is edit until confirmed. What if the user does
 not want to continue? Is there a cancel option?
+11. Which web browsers should our web application be compatible with?
+12. Is there any font you prefer us to use?
 
 - Back Server
 1. When can we get the Stripe API and docusign API Intro?
